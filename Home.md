@@ -16,3 +16,24 @@
 ![Logo - Gime copy](https://github.com/Hackatona-AGES-2023/Kroks/assets/62674436/df045de9-1bbd-4605-8013-2ca6638374a9)
 
 - Basta clicar nela agora e adicionar ao seu navegador. Da próxima vez que qualquer site for acessado as IAs em paralelo irão cada uma verificar a pagina e tornar o HTML mais acessível
+
+---
+
+## Como rodar?
+#### Backend:
+- Para rodar o backend, é necessário que as seguintes variáveis de ambiente estejam declaradas:
+```
+OPENAI_API_KEY="sua chave da open API"
+VISION_KEY="sua chave do vision"
+VISION_ENDPOINT="seu endpoint do vision"
+```
+- Agora só basta entrar na pasta <server/ , instalar as dependências e depois rodar o programa.
+``` zsh
+cd service/
+
+npm install
+npm build
+npm start
+```
+#### Frontend:
+- Para rodar a extensão localmente, basta entrar na página de [extensões](chrome://extensions/) do chrome, depois habilitar o modo desenvolvedor e em seguida carregar a extensão no modo sem compactação.
