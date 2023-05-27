@@ -21,13 +21,19 @@
 
 ## Como rodar?
 #### Backend:
-- Para rodar o backend, é necessário que as seguintes variáveis de ambiente estejam declaradas:
+- Para rodar o backend, é necessário que as seguintes variáveis de ambiente estejam declaradas ou no `.env`:
 ```
 OPENAI_API_KEY="sua chave da open API"
 VISION_KEY="sua chave do vision"
 VISION_ENDPOINT="seu endpoint do vision"
 ```
-- Agora só basta entrar na pasta `server/`, instalar as dependências e depois rodar o programa.
+ou, diretamente pelo terminal
+```
+export OPENAI_API_KEY="sua chave da open API"
+export VISION_KEY="sua chave do vision"
+export VISION_ENDPOINT="seu endpoint do vision"
+```
+- Agora só basta abrir o terminal, e executar os seguintes comando para entrar na pasta `server/`, instalar as dependências e depois rodar o programa.
 ``` zsh
 cd service/
 
