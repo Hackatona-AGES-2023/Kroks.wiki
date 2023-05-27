@@ -28,7 +28,7 @@ VISION_KEY="sua chave do vision"
 VISION_ENDPOINT="seu endpoint do vision"
 ```
 ou, diretamente pelo terminal
-```
+``` zsh
 export OPENAI_API_KEY="sua chave da open API"
 export VISION_KEY="sua chave do vision"
 export VISION_ENDPOINT="seu endpoint do vision"
