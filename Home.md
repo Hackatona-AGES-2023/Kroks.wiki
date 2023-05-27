@@ -22,7 +22,7 @@
 ## Como rodar?
 #### Backend:
 - Para rodar o backend, é necessário que as seguintes variáveis de ambiente estejam declaradas ou no `.env`:
-```
+``` zsh
 OPENAI_API_KEY="sua chave da open API"
 VISION_KEY="sua chave do vision"
 VISION_ENDPOINT="seu endpoint do vision"
