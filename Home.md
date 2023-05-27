@@ -19,7 +19,7 @@
 
 ---
 
-## Como rodar?
+## Como rodar localmente?
 #### Backend:
 - Para rodar o backend, é necessário que as seguintes variáveis de ambiente estejam declaradas ou no `.env`:
 ``` zsh
