@@ -27,7 +27,7 @@ OPENAI_API_KEY="sua chave da open API"
 VISION_KEY="sua chave do vision"
 VISION_ENDPOINT="seu endpoint do vision"
 ```
-- Agora só basta entrar na pasta >server/ , instalar as dependências e depois rodar o programa.
+- Agora só basta entrar na pasta `server/` , instalar as dependências e depois rodar o programa.
 ``` zsh
 cd service/
 
